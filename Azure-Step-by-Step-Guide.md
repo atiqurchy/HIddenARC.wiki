@@ -28,3 +28,9 @@ You can see it by ResoucesGroup--> VM-nsg
 
 ------------------------
 
+Number 05 Tips:
+
+The Azure portal sandbox for the Microsoft learn course:
+
+ https://portal.azure.com/learn.docs.microsoft.com
+-----------------------------
