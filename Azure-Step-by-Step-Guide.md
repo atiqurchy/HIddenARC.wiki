@@ -40,6 +40,8 @@ Check and Install Az module in Powershell:
 
 Get-InstalledModule -name AZ -allversions | select Name,Version                                                    
 InstallModule -Name Az -AllowClobber -Scope CurrentUser -Force
+
+
 connect-azaccount
 
 If you need any help contact me at https://twitter.com/atiqurctg 
